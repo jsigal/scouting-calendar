@@ -1,0 +1,634 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scouting Calendar Importer//council calendar//EN
+X-WR-CALNAME:GNYC-area Scouting Events — Upstate NY / Hudson Valley
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+COMMENT:This timezone only works from 1970-01-01 to 2038-01-01.
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0500
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700426T030000
+RDATE:19710425T030000,19720430T030000,19730429T030000,19740106T030000,1975
+ 0223T030000,19760425T030000,19770424T030000,19780430T030000,19790429T03000
+ 0,19800427T030000,19810426T030000,19820425T030000,19830424T030000,19840429
+ T030000,19850428T030000,19860427T030000,19870405T030000,19880403T030000,19
+ 890402T030000,19900401T030000,19910407T030000,19920405T030000,19930404T030
+ 000,19940403T030000,19950402T030000,19960407T030000,19970406T030000,199804
+ 05T030000,19990404T030000,20000402T030000,20010401T030000,20020407T030000,
+ 20030406T030000,20040404T030000,20050403T030000,20060402T030000,20070311T0
+ 30000,20080309T030000,20090308T030000,20100314T030000,20110313T030000,2012
+ 0311T030000,20130310T030000,20140309T030000,20150308T030000,20160313T03000
+ 0,20170312T030000,20180311T030000,20190310T030000,20200308T030000,20210314
+ T030000,20220313T030000,20230312T030000,20240310T030000,20250309T030000,20
+ 260308T030000,20270314T030000,20280312T030000,20290311T030000,20300310T030
+ 000,20310309T030000,20320314T030000,20330313T030000,20340312T030000,203503
+ 11T030000,20360309T030000,20370308T030000
+TZNAME:EDT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T020000
+RDATE:19711031T020000,19721029T020000,19731028T020000,19741027T020000,1975
+ 1026T020000,19761031T020000,19771030T020000,19781029T020000,19791028T02000
+ 0,19801026T020000,19811025T020000,19821031T020000,19831030T020000,19841028
+ T020000,19851027T020000,19861026T020000,19871025T020000,19881030T020000,19
+ 891029T020000,19901028T020000,19911027T020000,19921025T020000,19931031T020
+ 000,19941030T020000,19951029T020000,19961027T020000,19971026T020000,199810
+ 25T020000,19991031T020000,20001029T020000,20011028T020000,20021027T020000,
+ 20031026T020000,20041031T020000,20051030T020000,20061029T020000,20071104T0
+ 20000,20081102T020000,20091101T020000,20101107T020000,20111106T020000,2012
+ 1104T020000,20131103T020000,20141102T020000,20151101T020000,20161106T02000
+ 0,20171105T020000,20181104T020000,20191103T020000,20201101T020000,20211107
+ T020000,20221106T020000,20231105T020000,20241103T020000,20251102T020000,20
+ 261101T020000,20271107T020000,20281105T020000,20291104T020000,20301103T020
+ 000,20311102T020000,20321107T020000,20331106T020000,20341105T020000,203511
+ 04T020000,20361102T020000,20371101T020000
+TZNAME:EST
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Tech Merit Badge Day Workshop
+DTSTART;TZID=America/New_York:20261219T084500
+DTSTAMP:20261219T145824Z
+UID:72f5d175777f@scouting-calendar-importer
+DESCRIPTION:Tech Merit Badge Day Workshop×Dec 19th\, 8:45 AM - 3:00 PM\nJ
+ ohn Jay High School\nMore Details\nRegister\n\nSource: Greater Hudson Vall
+ ey Council
+LOCATION:John Jay High School
+URL:https://mycouncil.ghvscouting.org/Event/10424
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Luminaria
+DTSTART;TZID=America/New_York:20261220T130000
+DTSTAMP:20261219T145824Z
+UID:4e50c9b640d5@scouting-calendar-importer
+DESCRIPTION:Luminaria×Dec 20th\, 1:00 PM - 5:00 PM\nLasdon Park\nMore Det
+ ails\n\nSource: Greater Hudson Valley Council
+LOCATION:Lasdon Park
+URL:https://mycouncil.ghvscouting.org/Event/10425
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Camps Closed
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261228
+DTSTAMP:20261219T145824Z
+UID:5ce05d39ffae@scouting-calendar-importer
+DESCRIPTION:Camps Closed×Dec 25th - Dec 27th\nDurland Scout Reservation\n
+ More Details\n\nSource: Greater Hudson Valley Council
+LOCATION:Durland Scout Reservation
+URL:https://mycouncil.ghvscouting.org/Event/8204
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Christmas Day
+DTSTART;TZID=America/New_York:20261225T000000
+DTSTAMP:20261219T145824Z
+UID:b39f044da425@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=264310 | Christmas Day×Dec 25th\n\nMore Details\n\nSourc
+ e: Scouting Event\; NYC Scouting\; Greater Hudson Valley Council
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=264310
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Council Office Closed
+DTSTART;VALUE=DATE:20261228
+DTEND;VALUE=DATE:20270101
+DTSTAMP:20261219T145824Z
+UID:5983bb9bfcad@scouting-calendar-importer
+DESCRIPTION:Council Office Closed×Dec 28th - Dec 31st\n\nMore Details\n\n
+ Source: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10244
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Algonquin Committee Meeting ~ zoom
+DTSTART;TZID=America/New_York:20261228T193000
+DTSTAMP:20261219T145824Z
+UID:15e4b408536e@scouting-calendar-importer
+DESCRIPTION:Algonquin Committee Meeting ~ zoom×Dec 28th\, 7:30 PM - 8:30 
+ PM\n\nMore Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10398
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Camps Closed
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270104
+DTSTAMP:20261219T145824Z
+UID:dead1de2c46c@scouting-calendar-importer
+DESCRIPTION:Camps Closed×Jan 1st - Jan 3rd\nDurland Scout Reservation\nMo
+ re Details\n\nSource: Greater Hudson Valley Council
+LOCATION:Durland Scout Reservation
+URL:https://mycouncil.ghvscouting.org/Event/8205
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year's Day
+DTSTART;TZID=America/New_York:20270101T000000
+DTSTAMP:20261219T145824Z
+UID:f3815603bae0@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=264415 | New Year's Day×Jan 1st\n\nMore Details\n\nSourc
+ e: Scouting Event\; NYC Scouting\; Greater Hudson Valley Council
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=264415
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Croton River District Committee ~ Zoom
+DTSTART;TZID=America/New_York:20270104T193000
+DTSTAMP:20261219T145824Z
+UID:85847eacbe41@scouting-calendar-importer
+DESCRIPTION:Croton River District Committee ~ Zoom×Jan 4th\, 7:30 PM - 8:
+ 30 PM\n\nMore Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10322
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rockland Comm.s Mtg - zoom
+DTSTART;TZID=America/New_York:20270104T193000
+DTSTAMP:20261219T145824Z
+UID:8fa5f4f9aec2@scouting-calendar-importer
+DESCRIPTION:Rockland Comm.s Mtg - zoom×Jan 4th\, 7:30 PM - 8:30 PM\n\nMor
+ e Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10340
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Southern Districts RT ~ Zoom
+DTSTART;TZID=America/New_York:20270104T193000
+DTSTAMP:20261219T145824Z
+UID:d15917713771@scouting-calendar-importer
+DESCRIPTION:Southern Districts RT ~ Zoom×Jan 4th\, 7:30 PM - 9:00 PM\n\nM
+ ore Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10333
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Camp Read Staff Appreciation Dinner
+DTSTART;TZID=America/New_York:20270108T180000
+DTSTAMP:20261219T145824Z
+UID:ff33bc0ea092@scouting-calendar-importer
+DESCRIPTION:Camp Read Staff Appreciation Dinner×Jan 8th\, 6:00 PM - 8:30 
+ PM\nDurland Scout Reservation\nMore Details\nRegister\n\nSource: Greater H
+ udson Valley Council
+LOCATION:Durland Scout Reservation
+URL:https://mycouncil.ghvscouting.org/Event/10426
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NYLT Staff - April
+DTSTART;TZID=America/New_York:20270110T100000
+DTSTAMP:20261219T145824Z
+UID:2f60e760dfd2@scouting-calendar-importer
+DESCRIPTION:NYLT Staff - April×Jan 10th\, 10:00 AM - 3:00 PM\nDurland Sco
+ ut Reservation\nMore Details\n\nSource: Greater Hudson Valley Council
+LOCATION:Durland Scout Reservation
+URL:https://mycouncil.ghvscouting.org/Event/10393
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:OA Winter Awards Banquet
+DTSTART;TZID=America/New_York:20270110T150000
+DTSTAMP:20261219T145824Z
+UID:31061c847e63@scouting-calendar-importer
+DESCRIPTION:OA Winter Awards Banquet×Jan 10th\, 3:00 PM - 6:00 PM\nVilla 
+ Borghese\nMore Details\nRegister\n\nSource: Greater Hudson Valley Council
+LOCATION:Villa Borghese
+URL:https://mycouncil.ghvscouting.org/Event/10196
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Croton River District East Eagle Project Review
+DTSTART;TZID=America/New_York:20270111T190000
+DTSTAMP:20261219T145824Z
+UID:a4f6faad06e2@scouting-calendar-importer
+DESCRIPTION:Croton River District East Eagle Project Review×Jan 11th\, 7:
+ 00 PM - 8:00 PM\nSomer's Middle School\nMore Details\n\nSource: Greater Hu
+ dson Valley Council
+LOCATION:Somer's Middle School
+URL:https://mycouncil.ghvscouting.org/Event/10729
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dutchess Eagle Boards
+DTSTART;TZID=America/New_York:20270111T190000
+DTSTAMP:20261219T145824Z
+UID:3aea986a62b6@scouting-calendar-importer
+DESCRIPTION:Dutchess Eagle Boards×Jan 11th\, 7:00 PM - 8:30 PM\nSt. John'
+ s Evangelical Luther Church\nMore Details\n\nSource: Greater Hudson Valley
+  Council
+LOCATION:St. John's Evangelical Luther Church
+URL:https://mycouncil.ghvscouting.org/Event/10688
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rockland RT
+DTSTART;TZID=America/New_York:20270111T191500
+DTSTAMP:20261219T145824Z
+UID:cd859c6bab2f@scouting-calendar-importer
+DESCRIPTION:Rockland RT×Jan 11th\, 7:15 PM - 8:15 PM\nSummit Park Element
+ ary School - Cafeteria\nMore Details\n\nSource: Greater Hudson Valley Coun
+ cil
+LOCATION:Summit Park Elementary School - Cafeteria
+URL:https://mycouncil.ghvscouting.org/Event/10371
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Croton River District RT ~ virtual
+DTSTART;TZID=America/New_York:20270111T193000
+DTSTAMP:20261219T145824Z
+UID:517e955fb2b2@scouting-calendar-importer
+DESCRIPTION:Croton River District RT ~ virtual×Jan 11th\, 7:30 PM - 8:30 
+ PM\n\nMore Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10314
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dutchess RT & OA ~ Virtual
+DTSTART;TZID=America/New_York:20270112T190000
+DTSTAMP:20261219T145824Z
+UID:19cfbc5d4798@scouting-calendar-importer
+DESCRIPTION:Dutchess RT & OA ~ Virtual×Jan 12th\, 7:00 PM - 8:00 PM\n\nMo
+ re Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10385
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dutchess Eagle Project Proposal Review
+DTSTART;TZID=America/New_York:20270113T190000
+DTSTAMP:20261219T145824Z
+UID:06c291af4917@scouting-calendar-importer
+DESCRIPTION:Dutchess Eagle Project Proposal Review×Jan 13th\, 7:00 PM - 8
+ :30 PM\nFreedom Plains United Presbyterian Church\nMore Details\n\nSource:
+  Greater Hudson Valley Council
+LOCATION:Freedom Plains United Presbyterian Church
+URL:https://mycouncil.ghvscouting.org/Event/10712
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hudson-Delaware RT ~ zoom
+DTSTART;TZID=America/New_York:20270114T193000
+DTSTAMP:20261219T145824Z
+UID:eac9bff2e929@scouting-calendar-importer
+DESCRIPTION:Hudson-Delaware RT ~ zoom×Jan 14th\, 7:30 PM - 8:40 PM\n\nMor
+ e Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10353
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mohican Comm.s Mtg ~ Virtual
+DTSTART;TZID=America/New_York:20270114T193000
+DTSTAMP:20261219T145824Z
+UID:3df17850216e@scouting-calendar-importer
+DESCRIPTION:Mohican Comm.s Mtg ~ Virtual×Jan 14th\, 7:30 PM - 9:00 PM\n\n
+ More Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10360
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NRA Rifle Basic/Instructor Course\, part 1 of 2
+DTSTART;TZID=America/New_York:20270116T081500
+DTSTAMP:20261219T145824Z
+UID:2574389801d6@scouting-calendar-importer
+DESCRIPTION:NRA Rifle Basic/Instructor Course\, part 1 of 2×Jan 16th\, 8:
+ 15 AM - 4:30 PM\nCamp Bullowa\nMore Details\nRegister\n\nSource: Greater H
+ udson Valley Council
+LOCATION:Camp Bullowa
+URL:https://mycouncil.ghvscouting.org/Event/10418
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Metalwork Merit Badge
+DTSTART;TZID=America/New_York:20270116T090000
+DTSTAMP:20261219T145824Z
+UID:e3e5530e977d@scouting-calendar-importer
+DESCRIPTION:Metalwork Merit Badge×Jan 16th\, 9:00 AM - 2:00 PM\nSheetmeta
+ l Workers Local 38\nMore Details\nRegister\n\nSource: Greater Hudson Valle
+ y Council
+LOCATION:Sheetmetal Workers Local 38
+URL:https://mycouncil.ghvscouting.org/Event/10893
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NRA Rifle Basic/Instructor Course\, part 2 of 2
+DTSTART;TZID=America/New_York:20270117T081500
+DTSTAMP:20261219T145824Z
+UID:42d6d298effd@scouting-calendar-importer
+DESCRIPTION:NRA Rifle Basic/Instructor Course\, part 2 of 2×Jan 17th\, 8:
+ 15 AM - 4:30 PM\nCamp Bullowa\nMore Details\nRegister\n\nSource: Greater H
+ udson Valley Council
+LOCATION:Camp Bullowa
+URL:https://mycouncil.ghvscouting.org/Event/10419
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:MLK Jr. Day
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+DTSTAMP:20261219T145824Z
+UID:e7d5ae879b08@scouting-calendar-importer
+DESCRIPTION:MLK Jr. Day×Jan 18th\n\nMore Details\n\nSource: Greater Hudso
+ n Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/8131
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Eskimo Run
+DTSTART;TZID=America/New_York:20270123T091500
+DTSTAMP:20261219T145824Z
+UID:6067498b4b4d@scouting-calendar-importer
+DESCRIPTION:Eskimo Run×Jan 23rd\, 9:15 AM - 3:00 PM\nJames Baird Park\nMo
+ re Details\nRegister\n\nSource: Greater Hudson Valley Council
+LOCATION:James Baird Park
+URL:https://mycouncil.ghvscouting.org/Event/10429
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rockland District Eagle Boards
+DTSTART;TZID=America/New_York:20270123T091500
+DTSTAMP:20261219T145824Z
+UID:c0e422299266@scouting-calendar-importer
+DESCRIPTION:Rockland District Eagle Boards×Jan 23rd\, 9:15 AM - 1:30 PM\n
+ Street Community Center (Town of Clarkstown)\nMore Details\n\nSource: Grea
+ ter Hudson Valley Council
+LOCATION:Street Community Center (Town of Clarkstown)
+URL:https://mycouncil.ghvscouting.org/Event/10954
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cub and Scouts BSA Bowling!
+DTSTART;TZID=America/New_York:20270124T150000
+DTSTAMP:20261219T145824Z
+UID:4f020b5536c1@scouting-calendar-importer
+DESCRIPTION:Cub and Scouts BSA Bowling!×Jan 24th\, 3:00 PM - 5:00 PM\nNew
+  City Bowl and Batting Cages\nMore Details\nRegister\n\nSource: Greater Hu
+ dson Valley Council
+LOCATION:New City Bowl and Batting Cages
+URL:https://mycouncil.ghvscouting.org/Event/10431
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Algonquin Committee Meeting ~ zoom
+DTSTART;TZID=America/New_York:20270125T193000
+DTSTAMP:20261219T145824Z
+UID:3cbd48c897af@scouting-calendar-importer
+DESCRIPTION:Algonquin Committee Meeting ~ zoom×Jan 25th\, 7:30 PM - 8:30 
+ PM\n\nMore Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10399
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Croton River District Committee ~ Zoom
+DTSTART;TZID=America/New_York:20270125T193000
+DTSTAMP:20261219T145824Z
+UID:4c81c2ec6224@scouting-calendar-importer
+DESCRIPTION:Croton River District Committee ~ Zoom×Jan 25th\, 7:30 PM - 8
+ :30 PM\n\nMore Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10323
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Operations Mtg - Zoom
+DTSTART;TZID=America/New_York:20270125T193000
+DTSTAMP:20261219T145824Z
+UID:25549734aea7@scouting-calendar-importer
+DESCRIPTION:Operations Mtg - Zoom×Jan 25th\, 7:30 PM - 9:00 PM\n\nMore De
+ tails\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10208
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dutchess Eagle Boards
+DTSTART;TZID=America/New_York:20270126T190000
+DTSTAMP:20261219T145824Z
+UID:efc63a297762@scouting-calendar-importer
+DESCRIPTION:Dutchess Eagle Boards×Jan 26th\, 7:00 PM - 8:30 PM\nFreedom P
+ lains United Presbyterian Church\nMore Details\n\nSource: Greater Hudson V
+ alley Council
+LOCATION:Freedom Plains United Presbyterian Church
+URL:https://mycouncil.ghvscouting.org/Event/10700
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Special Needs Mtg - zoom
+DTSTART;TZID=America/New_York:20270127T193000
+DTSTAMP:20261219T145824Z
+UID:b3da5c0a8acc@scouting-calendar-importer
+DESCRIPTION:Special Needs Mtg - zoom×Jan 27th\, 7:30 PM - 9:00 PM\n\nMore
+  Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10227
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:The Four Chaplains Service
+DTSTART;TZID=America/New_York:20270131T120000
+DTSTAMP:20261219T145824Z
+UID:f66cc0b4d92e@scouting-calendar-importer
+DESCRIPTION:The Four Chaplains Service×Jan 31st\, 12:00 PM - 1:30 PM\nNau
+ rushaun Presbyterian Church\nMore Details\n\nSource: Greater Hudson Valley
+  Council
+LOCATION:Naurushaun Presbyterian Church
+URL:https://mycouncil.ghvscouting.org/Event/10432
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Croton River District East Eagle Project Review
+DTSTART;TZID=America/New_York:20270201T190000
+DTSTAMP:20261219T145824Z
+UID:82cbca8816f8@scouting-calendar-importer
+DESCRIPTION:Croton River District East Eagle Project Review×Feb 1st\, 7:0
+ 0 PM - 8:00 PM\nSomer's Middle School\nMore Details\n\nSource: Greater Hud
+ son Valley Council
+LOCATION:Somer's Middle School
+URL:https://mycouncil.ghvscouting.org/Event/10730
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Croton River District RT ~ virtual
+DTSTART;TZID=America/New_York:20270201T193000
+DTSTAMP:20261219T145824Z
+UID:581953f78f1c@scouting-calendar-importer
+DESCRIPTION:Croton River District RT ~ virtual×Feb 1st\, 7:30 PM - 8:30 P
+ M\n\nMore Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10315
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bullowa Klondike and Iditarod
+DTSTART;TZID=America/New_York:20270206T064500
+DTSTAMP:20261219T145824Z
+UID:3297b5c14642@scouting-calendar-importer
+DESCRIPTION:Bullowa Klondike and Iditarod×Feb 6th\, 6:45 AM - 4:30 PM\nCa
+ mp Bullowa\nMore Details\nRegister\n\nSource: Greater Hudson Valley Counci
+ l
+LOCATION:Camp Bullowa
+URL:https://mycouncil.ghvscouting.org/Event/10437
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FDR Park Klondike
+DTSTART;TZID=America/New_York:20270206T080000
+DTSTAMP:20261219T145824Z
+UID:e552bcb0e061@scouting-calendar-importer
+DESCRIPTION:FDR Park Klondike×Feb 6th\, 8:00 AM - 4:00 PM\nFDR State Park
+ \nMore Details\nRegister\n\nSource: Greater Hudson Valley Council
+LOCATION:FDR State Park
+URL:https://mycouncil.ghvscouting.org/Event/10438
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NYLT Staff - April
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270208
+DTSTAMP:20261219T145824Z
+UID:e8a7fdbed534@scouting-calendar-importer
+DESCRIPTION:Starts 8:00 AM on Sat Feb 06.\n\nNYLT Staff - April×Feb 6th\,
+  8:00 AM - Feb 7th\, 3:00 PM\nDurland Scout Reservation\nMore Details\n\nS
+ ource: Greater Hudson Valley Council
+LOCATION:Durland Scout Reservation
+URL:https://mycouncil.ghvscouting.org/Event/10435
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Electricity Merit Badge
+DTSTART;TZID=America/New_York:20270206T090000
+DTSTAMP:20261219T145824Z
+UID:9692e306aec3@scouting-calendar-importer
+DESCRIPTION:Electricity Merit Badge×Feb 6th\, 9:00 AM - 2:00 PM\nIBEW Loc
+ al Union 363 (class is in Training Center on left)\nMore Details\nRegister
+ \n\nSource: Greater Hudson Valley Council
+LOCATION:IBEW Local Union 363 (class is in Training Center on left)
+URL:https://mycouncil.ghvscouting.org/Event/10984
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:FDR Park Webelos/AoL Klondike
+DTSTART;TZID=America/New_York:20270206T093000
+DTSTAMP:20261219T145824Z
+UID:40d6d5efef86@scouting-calendar-importer
+DESCRIPTION:FDR Park Webelos/AoL Klondike×Feb 6th\, 9:30 AM - 2:00 PM\nFD
+ R State Park\nMore Details\nRegister\n\nSource: Greater Hudson Valley Coun
+ cil
+LOCATION:FDR State Park
+URL:https://mycouncil.ghvscouting.org/Event/10976
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Catholic - Rockland Scout Sunday
+DTSTART;TZID=America/New_York:20270207T140000
+DTSTAMP:20261219T145824Z
+UID:12e1fbb2a07c@scouting-calendar-importer
+DESCRIPTION:Catholic - Rockland Scout Sunday×Feb 7th\, 2:00 PM - 3:00 PM
+ \nSt. Francis of Assisi Church\nMore Details\n\nSource: Greater Hudson Val
+ ley Council
+LOCATION:St. Francis of Assisi Church
+URL:https://mycouncil.ghvscouting.org/Event/10433
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dutchess Eagle Boards
+DTSTART;TZID=America/New_York:20270208T190000
+DTSTAMP:20261219T145824Z
+UID:d643c53d2cbc@scouting-calendar-importer
+DESCRIPTION:Dutchess Eagle Boards×Feb 8th\, 7:00 PM - 8:30 PM\nSt. John's
+  Evangelical Luther Church\nMore Details\n\nSource: Greater Hudson Valley 
+ Council
+LOCATION:St. John's Evangelical Luther Church
+URL:https://mycouncil.ghvscouting.org/Event/10689
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rockland RT
+DTSTART;TZID=America/New_York:20270208T191500
+DTSTAMP:20261219T145824Z
+UID:b7b937548730@scouting-calendar-importer
+DESCRIPTION:Rockland RT×Feb 8th\, 7:15 PM - 8:15 PM\nSummit Park Elementa
+ ry School - Cafeteria\nMore Details\n\nSource: Greater Hudson Valley Counc
+ il
+LOCATION:Summit Park Elementary School - Cafeteria
+URL:https://mycouncil.ghvscouting.org/Event/10372
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dutchess RT & OA ~ Virtual
+DTSTART;TZID=America/New_York:20270209T190000
+DTSTAMP:20261219T145824Z
+UID:61407d63ad8d@scouting-calendar-importer
+DESCRIPTION:Dutchess RT & OA ~ Virtual×Feb 9th\, 7:00 PM - 8:00 PM\n\nMor
+ e Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10386
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dutchess Eagle Project Proposal Review
+DTSTART;TZID=America/New_York:20270210T190000
+DTSTAMP:20261219T145824Z
+UID:1493366eba92@scouting-calendar-importer
+DESCRIPTION:Dutchess Eagle Project Proposal Review×Feb 10th\, 7:00 PM - 8
+ :30 PM\nFreedom Plains United Presbyterian Church\nMore Details\n\nSource:
+  Greater Hudson Valley Council
+LOCATION:Freedom Plains United Presbyterian Church
+URL:https://mycouncil.ghvscouting.org/Event/10713
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Hudson-Delaware RT ~ zoom
+DTSTART;TZID=America/New_York:20270211T193000
+DTSTAMP:20261219T145824Z
+UID:4beae0b82bfa@scouting-calendar-importer
+DESCRIPTION:Hudson-Delaware RT ~ zoom×Feb 11th\, 7:30 PM - 8:40 PM\n\nMor
+ e Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10354
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Mohican Comm.s Mtg ~ Virtual
+DTSTART;TZID=America/New_York:20270211T193000
+DTSTAMP:20261219T145824Z
+UID:fde33a131a8d@scouting-calendar-importer
+DESCRIPTION:Mohican Comm.s Mtg ~ Virtual×Feb 11th\, 7:30 PM - 9:00 PM\n\n
+ More Details\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10361
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Rockland Scout Shabbat
+DTSTART;VALUE=DATE:20270212
+DTEND;VALUE=DATE:20270313
+DTSTAMP:20261219T145824Z
+UID:f8309091a16f@scouting-calendar-importer
+DESCRIPTION:Starts 7:00 PM on Fri Feb 12.\n\nRockland Scout Shabbat×Feb 1
+ 2th\, 7:00 PM - 9:00 PM\nThe Reform Temple of Rockland\nMore Details\n\nSo
+ urce: Greater Hudson Valley Council
+LOCATION:The Reform Temple of Rockland
+URL:https://mycouncil.ghvscouting.org/Event/10444
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Architecture Merit Badge!
+DTSTART;TZID=America/New_York:20270213T083000
+DTSTAMP:20261219T145824Z
+UID:c5d78f21b5e5@scouting-calendar-importer
+DESCRIPTION:Architecture Merit Badge!×Feb 13th\, 8:30 AM - 10:30 AM\n1 Wo
+ rld Trade Center\nMore Details\nRegister\n\nSource: Greater Hudson Valley 
+ Council
+LOCATION:1 World Trade Center
+URL:https://mycouncil.ghvscouting.org/Event/10827
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:NRA Range Safety Officer (RSO) Training
+DTSTART;TZID=America/New_York:20270213T083000
+DTSTAMP:20261219T145824Z
+UID:54fd637d1253@scouting-calendar-importer
+DESCRIPTION:NRA Range Safety Officer (RSO) Training×Feb 13th\, 8:30 AM - 
+ 6:00 PM\nCamp Bullowa\nMore Details\nRegister\n\nSource: Greater Hudson Va
+ lley Council
+LOCATION:Camp Bullowa
+URL:https://mycouncil.ghvscouting.org/Event/10427
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cub Scout STEM Workshop
+DTSTART;TZID=America/New_York:20270213T090000
+DTSTAMP:20261219T145824Z
+UID:43c3ceea7b02@scouting-calendar-importer
+DESCRIPTION:Cub Scout STEM Workshop×Feb 13th\, 9:00 AM - 3:00 PM\nJohn Ja
+ y High School - Cafeteria\nMore Details\nRegister\n\nSource: Greater Hudso
+ n Valley Council
+LOCATION:John Jay High School - Cafeteria
+URL:https://mycouncil.ghvscouting.org/Event/10439
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Protestant - Rockland Scout Sunday
+DTSTART;TZID=America/New_York:20270214T103000
+DTSTAMP:20261219T145824Z
+UID:06f60ec567a1@scouting-calendar-importer
+DESCRIPTION:Protestant - Rockland Scout Sunday×Feb 14th\, 10:30 AM - 12:0
+ 0 PM\nLiving Hope United Methodist Church\nMore Details\nRegister\n\nSourc
+ e: Greater Hudson Valley Council
+LOCATION:Living Hope United Methodist Church
+URL:https://mycouncil.ghvscouting.org/Event/10434
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Presidents Day
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+DTSTAMP:20261219T145824Z
+UID:5a5c78b06e51@scouting-calendar-importer
+DESCRIPTION:Presidents Day×Feb 15th\n\nMore Details\n\nSource: Greater Hu
+ dson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/8136
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Board Meeting ~ Zoom
+DTSTART;TZID=America/New_York:20270216T193000
+DTSTAMP:20261219T145824Z
+UID:14244c3227f5@scouting-calendar-importer
+DESCRIPTION:Board Meeting ~ Zoom×Feb 16th\, 7:30 PM - 9:00 PM\n\nMore Det
+ ails\n\nSource: Greater Hudson Valley Council
+URL:https://mycouncil.ghvscouting.org/Event/10213
+END:VEVENT
+END:VCALENDAR
