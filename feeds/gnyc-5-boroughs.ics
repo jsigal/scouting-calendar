@@ -1,0 +1,546 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Scouting Calendar Importer//council calendar//EN
+X-WR-CALNAME:GNYC-area Scouting Events — GNYC / 5 Boroughs
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+X-WR-TIMEZONE:America/New_York
+BEGIN:VTIMEZONE
+TZID:America/New_York
+COMMENT:This timezone only works from 1970-01-01 to 2038-01-01.
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZNAME:EST
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0500
+END:STANDARD
+BEGIN:DAYLIGHT
+DTSTART:19700426T030000
+RDATE:19710425T030000,19720430T030000,19730429T030000,19740106T030000,1975
+ 0223T030000,19760425T030000,19770424T030000,19780430T030000,19790429T03000
+ 0,19800427T030000,19810426T030000,19820425T030000,19830424T030000,19840429
+ T030000,19850428T030000,19860427T030000,19870405T030000,19880403T030000,19
+ 890402T030000,19900401T030000,19910407T030000,19920405T030000,19930404T030
+ 000,19940403T030000,19950402T030000,19960407T030000,19970406T030000,199804
+ 05T030000,19990404T030000,20000402T030000,20010401T030000,20020407T030000,
+ 20030406T030000,20040404T030000,20050403T030000,20060402T030000,20070311T0
+ 30000,20080309T030000,20090308T030000,20100314T030000,20110313T030000,2012
+ 0311T030000,20130310T030000,20140309T030000,20150308T030000,20160313T03000
+ 0,20170312T030000,20180311T030000,20190310T030000,20200308T030000,20210314
+ T030000,20220313T030000,20230312T030000,20240310T030000,20250309T030000,20
+ 260308T030000,20270314T030000,20280312T030000,20290311T030000,20300310T030
+ 000,20310309T030000,20320314T030000,20330313T030000,20340312T030000,203503
+ 11T030000,20360309T030000,20370308T030000
+TZNAME:EDT
+TZOFFSETFROM:-0500
+TZOFFSETTO:-0400
+END:DAYLIGHT
+BEGIN:STANDARD
+DTSTART:19701025T020000
+RDATE:19711031T020000,19721029T020000,19731028T020000,19741027T020000,1975
+ 1026T020000,19761031T020000,19771030T020000,19781029T020000,19791028T02000
+ 0,19801026T020000,19811025T020000,19821031T020000,19831030T020000,19841028
+ T020000,19851027T020000,19861026T020000,19871025T020000,19881030T020000,19
+ 891029T020000,19901028T020000,19911027T020000,19921025T020000,19931031T020
+ 000,19941030T020000,19951029T020000,19961027T020000,19971026T020000,199810
+ 25T020000,19991031T020000,20001029T020000,20011028T020000,20021027T020000,
+ 20031026T020000,20041031T020000,20051030T020000,20061029T020000,20071104T0
+ 20000,20081102T020000,20091101T020000,20101107T020000,20111106T020000,2012
+ 1104T020000,20131103T020000,20141102T020000,20151101T020000,20161106T02000
+ 0,20171105T020000,20181104T020000,20191103T020000,20201101T020000,20211107
+ T020000,20221106T020000,20231105T020000,20241103T020000,20251102T020000,20
+ 261101T020000,20271107T020000,20281105T020000,20291104T020000,20301103T020
+ 000,20311102T020000,20321107T020000,20331106T020000,20341105T020000,203511
+ 04T020000,20361102T020000,20371101T020000
+TZNAME:EST
+TZOFFSETFROM:-0400
+TZOFFSETTO:-0500
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+SUMMARY:Winter Camp 2026
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
+DTSTAMP:20261226T154017Z
+UID:455e7fbbbb4f@scouting-calendar-importer
+DESCRIPTION:Starts 1:00 PM on Sun Dec 27.\n\nHead to tenmileriver.org/wint
+ ercamp for merit badges and more information!Scratch that summer camp itch
+  and come to Winter Camp!...\n\nSource: Scouting Event\; NYC Scouting\; Al
+ pine Scout Camp
+LOCATION:Alpine Scout Camp\, Alpine\, New Jersey
+URL:https://scoutingevent.com/640-winter26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lodge Executive Committee Meeting
+DTSTART;TZID=America/New_York:20261228T190000
+DTSTAMP:20261226T154017Z
+UID:4e2d8aec1096@scouting-calendar-importer
+DESCRIPTION:Kintecoying Lodge #4 LEC Meeting\n\nThe LEC is run by and for 
+ the Lodge and Chapter officers\, committee chairs\, and their advisers...
+ \n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=662267
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New Year's Day
+DTSTART;TZID=America/New_York:20270101T000000
+DTSTAMP:20261226T154017Z
+UID:f3815603bae0@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=264415 | New Year's Day×Jan 1st\n\nMore Details\n\nSourc
+ e: Scouting Event\; NYC Scouting\; Greater Hudson Valley Council
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=264415
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aquehonga Eagle BORs
+DTSTART;TZID=America/New_York:20270104T190000
+DTSTAMP:20261226T154017Z
+UID:215c57c15b6a@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=687741\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=687741
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn District Committee Meeting
+DTSTART;VALUE=DATE:20270105
+DTEND;VALUE=DATE:20270106
+DTSTAMP:20261226T154017Z
+UID:256b3f6b3789@scouting-calendar-importer
+DESCRIPTION:Source: NYC Scouting
+LOCATION:January Brooklyn District Meeting
+URL:https://scoutingevent.com/640-bkdistrict26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exploring Law @ Queens District Attorney's Office
+DTSTART;TZID=America/New_York:20270105T160000
+DTSTAMP:20261226T154017Z
+UID:5e097f36d65d@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=713298\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=713298
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn District Committee Meeting — January Brooklyn District 
+ Meeting
+DTSTART;TZID=America/New_York:20270105T190000
+DTSTAMP:20261226T154017Z
+UID:dbd710d92def@scouting-calendar-importer
+DESCRIPTION:Brooklyn District Committee Meeting1st Tuesday of the MonthThe
+  Brooklyn District Committee meets on the first Tuesday of each mo...\n\nS
+ ource: Scouting Event
+LOCATION:Brooklyn\, Brooklyn\, New York
+URL:https://scoutingevent.com/640-bkdistrict26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AQ District Committee
+DTSTART;TZID=America/New_York:20270105T193000
+DTSTAMP:20261226T154017Z
+UID:cfe2eb846a8b@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=665428\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:William H. Pouch Scout Camp\, Staten Island\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=665428
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trailblazer District Committee Meeting
+DTSTART;TZID=America/New_York:20270106T193000
+DTSTAMP:20261226T154017Z
+UID:889c729eace5@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=716430\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:Trinity  Lutheran Church of Middle Village\, Flushing\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=716430
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2027 Founders District Wint-o-ree
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270110
+DTSTAMP:20261226T154017Z
+UID:2259691fdf22@scouting-calendar-importer
+DESCRIPTION:Source: NYC Scouting
+LOCATION:The 2027 Scout Games Camporee
+URL:https://scoutingevent.com/640-2027founderswintoree
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2027 Founders District Wint-o-ree — The 2027 Scout Games Campore
+ e
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+DTSTAMP:20261226T154017Z
+UID:e55fe0f7ae74@scouting-calendar-importer
+DESCRIPTION:Starts 8:00 PM on Fri Jan 08.\n\n2027 Founders District Wint-o
+ -reeWhen: January 8-10\, 2027Where: Alpine Scout CampCost: $15 per youth (
+ includes patch\, snacks\, an...\n\nSource: Scouting Event
+LOCATION:Alpine Day Camp\, Alpine\, New Jersey
+URL:https://scoutingevent.com/640-2027founderswintoree
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Big Apple Roundtable
+DTSTART;TZID=America/New_York:20270111T183000
+DTSTAMP:20261226T154017Z
+UID:d643e8a4dcdf@scouting-calendar-importer
+DESCRIPTION:Big Apple Roundtable\n\nAll are welcome to join us on the 2nd 
+ Monday of each month for the Big Apple Roundtable! Roundtable will b...\n
+ \nSource: Scouting Event\; NYC Scouting
+LOCATION:GNYC Service Center\, New York\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=680359
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn Roundtable
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270113
+DTSTAMP:20261226T154017Z
+UID:28109b9fdcb6@scouting-calendar-importer
+DESCRIPTION:Source: NYC Scouting
+LOCATION:January Brooklyn Roundtable
+URL:https://scoutingevent.com/640-bkroundtable26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aquehonga Roundtable
+DTSTART;TZID=America/New_York:20270112T193000
+DTSTAMP:20261226T154017Z
+UID:c8c0aba84a1c@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=604772\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:William H. Pouch Scout Camp\, Staten Island\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=604772
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn Roundtable — January Brooklyn Roundtable
+DTSTART;TZID=America/New_York:20270112T193000
+DTSTAMP:20261226T154017Z
+UID:4a9c04627e99@scouting-calendar-importer
+DESCRIPTION:Brooklyn Roundtable2nd Tuesday of the MonthEvery month Brookly
+ n Scouters gather on the 2nd Tuesday of the month to learn\, share ...\n\n
+ Source: Scouting Event
+LOCATION:St. Edmund Church\, Brooklyn\, New York
+URL:https://scoutingevent.com/640-bkroundtable26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trailblazer District Roundtable
+DTSTART;TZID=America/New_York:20270112T193000
+DTSTAMP:20261226T154017Z
+UID:b56cc4aba7b0@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=716424\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:St Demetrios Greek Church & School\, Astoria\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=716424
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:New York City Scouting Alumni Reception
+DTSTART;TZID=America/New_York:20270114T180000
+DTSTAMP:20261226T154017Z
+UID:2ae17133f620@scouting-calendar-importer
+DESCRIPTION:For more information visit https://nycscouting.org/event/alumn
+ i27/\n\nSource: Scouting Event\; NYC Scouting
+URL:https://nycscouting.org/event/alumni27/
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Birthday of Martin Luther King\, Jr.
+DTSTART;TZID=America/New_York:20270118T000000
+DTSTAMP:20261226T154017Z
+UID:f1f1b8d167ac@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=264517\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=264517
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exploring Law @ Queens District Attorney's Office
+DTSTART;TZID=America/New_York:20270119T160000
+DTSTAMP:20261226T154017Z
+UID:6c67b62315a1@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=713299\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=713299
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exploring Aviation @ LaGuardia Airport
+DTSTART;TZID=America/New_York:20270121T163000
+DTSTAMP:20261226T154017Z
+UID:fef19ea31f6e@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=713341\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=713341
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exploring Healthcare @ Northwell Health
+DTSTART;TZID=America/New_York:20270121T163000
+DTSTAMP:20261226T154017Z
+UID:df4d1440aa35@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=713329\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=713329
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:GNYC Trex 2027
+DTSTART;TZID=America/New_York:20270123T080000
+DTSTAMP:20261226T154017Z
+UID:17a6bfaa116a@scouting-calendar-importer
+DESCRIPTION:Get ready for the most expansive TrEx yet! This year’s Train
+ ing Extravaganza offers nearly 70 sessions across every corner of ... | Fo
+ r more information visit https://scoutingevent.com/640-trex\n\nSource: Sco
+ uting Event\; NYC Scouting\; Brooklyn Districts Calendar (Breukelen & Lena
+ pe Bay)
+LOCATION:Xavier High School\,  New York\, New York
+URL:https://scoutingevent.com/640-trex
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lodge Executive Committee Meeting
+DTSTART;TZID=America/New_York:20270125T190000
+DTSTAMP:20261226T154017Z
+UID:c15e51ce78a1@scouting-calendar-importer
+DESCRIPTION:Kintecoying Lodge #4 LEC Meeting\n\nThe LEC is run by and for 
+ the Lodge and Chapter officers\, committee chairs\, and their advisers...
+ \n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=662268
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn District Commissioners' Meeting
+DTSTART;VALUE=DATE:20270126
+DTEND;VALUE=DATE:20270127
+DTSTAMP:20261226T154017Z
+UID:688565e417a8@scouting-calendar-importer
+DESCRIPTION:Source: NYC Scouting
+LOCATION:January Brooklyn Commissioner Meeting
+URL:https://scoutingevent.com/640-bkcommissioner26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn District Commissioners' Meeting — January Brooklyn Comm
+ issioner Meeting
+DTSTART;TZID=America/New_York:20270126T190000
+DTSTAMP:20261226T154017Z
+UID:05b22ceeec52@scouting-calendar-importer
+DESCRIPTION:Brooklyn District Commissioner's Meeting4th Tuesday of the Mon
+ thThe Brooklyn Commissioner's meeting brings together the District...\n\nS
+ ource: Scouting Event
+LOCATION:Virtual Meeting\, New York
+URL:https://scoutingevent.com/640-bkcommissioner26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aquehonga Commissioner's Meeting
+DTSTART;TZID=America/New_York:20270126T193000
+DTSTAMP:20261226T154017Z
+UID:a157b68dc844@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=604868\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:William H. Pouch Scout Camp\, Staten Island\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=604868
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Bronx- Manhattan Klondike Derby 2027
+DTSTART;VALUE=DATE:20270129
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261226T154017Z
+UID:ee15774827a7@scouting-calendar-importer
+DESCRIPTION:Starts 6:00 PM on Fri Jan 29.\n\nBronx Annual Klondike DerbyAl
+ pine Scout CampJanaury 29-31 2027.Check In- Saturday @ 9AMCost: $20 per Yo
+ uth Please register as a...\n\nSource: Scouting Event\; NYC Scouting\; Alp
+ ine Scout Camp
+LOCATION:Alpine Scout Camp\, Alpine\, New Jersey
+URL:https://scoutingevent.com/640-klondike
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aquehonga Klondike Derby
+DTSTART;TZID=America/New_York:20270130T080000
+DTSTAMP:20261226T154017Z
+UID:e95bd1a6d127@scouting-calendar-importer
+DESCRIPTION:Register before January 10th\, 2027to save $10 per Scout!\n\nS
+ ource: Scouting Event\; NYC Scouting
+LOCATION:William H. Pouch Scout Camp\, Staten Island\, New York
+URL:https://scoutingevent.com/640-aqklondike
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn Klondike Derby 2027
+DTSTART;VALUE=DATE:20270131
+DTEND;VALUE=DATE:20270201
+DTSTAMP:20261226T154017Z
+UID:24fc2c365561@scouting-calendar-importer
+DESCRIPTION:Source: NYC Scouting
+LOCATION:Troop/Crew/Ship Registration
+URL:https://scoutingevent.com/640-bkklondike27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn Klondike Derby 2027 — Troop/Crew/Ship Registration
+DTSTART;TZID=America/New_York:20270131T100000
+DTSTAMP:20261226T154017Z
+UID:c83967bd62fc@scouting-calendar-importer
+DESCRIPTION:Coney Island Beach @ Stillwell AvenueSUNDAY\, January 31\, 202
+ 711am - 4pmScout Cost: $12Adult Cost: $4Compete In Events!Race Your ...\n
+ \nSource: Scouting Event
+LOCATION:Coney Island Beach\, Brooklyn\, New York
+URL:https://scoutingevent.com/640-bkklondike27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aquehonga Eagle BORs
+DTSTART;TZID=America/New_York:20270201T190000
+DTSTAMP:20261226T154017Z
+UID:e838b6024db6@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=687742\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=687742
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn District Committee Meeting — February Brooklyn District
+  Meeting
+DTSTART;TZID=America/New_York:20270202T190000
+DTSTAMP:20261226T154017Z
+UID:9014500404df@scouting-calendar-importer
+DESCRIPTION:Brooklyn District Committee Meeting1st Tuesday of the MonthThe
+  Brooklyn District Committee meets on the first Tuesday of each mo...\n\nS
+ ource: Scouting Event
+LOCATION:Brooklyn\, Brooklyn\, New York
+URL:https://scoutingevent.com/640-bkdistrict26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:AQ District Committee
+DTSTART;TZID=America/New_York:20270202T193000
+DTSTAMP:20261226T154017Z
+UID:21ae211a358f@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=665429\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:William H. Pouch Scout Camp\, Staten Island\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=665429
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trailblazer District Committee Meeting
+DTSTART;TZID=America/New_York:20270203T193000
+DTSTAMP:20261226T154017Z
+UID:0d93eb22afc4@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=716431\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:Trinity  Lutheran Church of Middle Village\, Flushing\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=716431
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Outdoor Skill Series 2027
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261226T154017Z
+UID:9940bae8a14f@scouting-calendar-importer
+DESCRIPTION:Source: NYC Scouting\; Alpine Scout Camp
+LOCATION:2/6: First Aid
+URL:https://scoutingevent.com/640-OSS27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Outdoor Skill Series 2027 — 2/6: First Aid
+DTSTART;TZID=America/New_York:20270206T000000
+DTSTAMP:20261226T154017Z
+UID:dfe851d9c2c5@scouting-calendar-importer
+DESCRIPTION:Important\, please readCome join our Outdoor Skills Series. Si
+ gn up for 1 session or all of them! There is something to fit every...\n\n
+ Source: Scouting Event
+LOCATION:Alpine Scout Camp\, Alpine\, New Jersey
+URL:https://scoutingevent.com/640-OSS27
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aquehonga District Pinewood Derby
+DTSTART;TZID=America/New_York:20270206T100000
+DTSTAMP:20261226T154017Z
+UID:bb575b0947b0@scouting-calendar-importer
+DESCRIPTION:Aquehonga District Pinewood Derby at the Staten Island Mall. P
+ lease refer to attached documents for particulars.Cars and Scouts ...\n\nS
+ ource: Scouting Event\; NYC Scouting
+LOCATION:Staten Island Mall\, Staten Island\, New York
+URL:https://scoutingevent.com/640-aqpwd
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Big Apple Roundtable
+DTSTART;TZID=America/New_York:20270208T183000
+DTSTAMP:20261226T154017Z
+UID:4da0cfd01f80@scouting-calendar-importer
+DESCRIPTION:Big Apple Roundtable\n\nAll are welcome to join us on the 2nd 
+ Monday of each month for the Big Apple Roundtable! Roundtable will b...\n
+ \nSource: Scouting Event\; NYC Scouting
+LOCATION:GNYC Service Center\, New York\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=680360
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aquehonga Roundtable
+DTSTART;TZID=America/New_York:20270209T193000
+DTSTAMP:20261226T154017Z
+UID:9042d691c43b@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=604773\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:William H. Pouch Scout Camp\, Staten Island\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=604773
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn Roundtable — February Brooklyn Roundtable
+DTSTART;TZID=America/New_York:20270209T193000
+DTSTAMP:20261226T154017Z
+UID:b947002d5e9d@scouting-calendar-importer
+DESCRIPTION:Brooklyn Roundtable2nd Tuesday of the MonthEvery month Brookly
+ n Scouters gather on the 2nd Tuesday of the month to learn\, share ...\n\n
+ Source: Scouting Event
+LOCATION:St. Edmund Church\, Brooklyn\, New York
+URL:https://scoutingevent.com/640-bkroundtable26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Trailblazer District Roundtable
+DTSTART;TZID=America/New_York:20270209T193000
+DTSTAMP:20261226T154017Z
+UID:7d3b3f814fca@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=716425\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:St Demetrios Greek Church & School\, Astoria\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=716425
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Washington's Birthday
+DTSTART;TZID=America/New_York:20270215T000000
+DTSTAMP:20261226T154017Z
+UID:da0176ec6a72@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=264619\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=264619
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exploring Aviation @ LaGuardia Airport
+DTSTART;TZID=America/New_York:20270218T163000
+DTSTAMP:20261226T154017Z
+UID:c2f7ab4e36d4@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=713342\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=713342
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Exploring Healthcare @ Northwell Health
+DTSTART;TZID=America/New_York:20270218T163000
+DTSTAMP:20261226T154017Z
+UID:513fff8e8db8@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=713330\n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=713330
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lodge Executive Committee Meeting
+DTSTART;TZID=America/New_York:20270222T190000
+DTSTAMP:20261226T154017Z
+UID:200af36f0208@scouting-calendar-importer
+DESCRIPTION:Kintecoying Lodge #4 LEC Meeting\n\nThe LEC is run by and for 
+ the Lodge and Chapter officers\, committee chairs\, and their advisers...
+ \n\nSource: Scouting Event\; NYC Scouting
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=662269
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Brooklyn District Commissioners' Meeting — February Brooklyn Com
+ missioner Meeting
+DTSTART;TZID=America/New_York:20270223T190000
+DTSTAMP:20261226T154017Z
+UID:43ed156131d3@scouting-calendar-importer
+DESCRIPTION:Brooklyn District Commissioner's Meeting4th Tuesday of the Mon
+ thThe Brooklyn Commissioner's meeting brings together the District...\n\nS
+ ource: Scouting Event
+LOCATION:Virtual Meeting\, New York
+URL:https://scoutingevent.com/640-bkcommissioner26
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Aquehonga Commissioner's Meeting
+DTSTART;TZID=America/New_York:20270223T193000
+DTSTAMP:20261226T154017Z
+UID:1bb6b1262d53@scouting-calendar-importer
+DESCRIPTION:For more information visit https://scoutingevent.com/?OrgKey=B
+ SA640&calendarID=604869\n\nSource: Scouting Event\; NYC Scouting
+LOCATION:William H. Pouch Scout Camp\, Staten Island\, New York
+URL:https://scoutingevent.com/?OrgKey=BSA640&calendarID=604869
+END:VEVENT
+END:VCALENDAR
